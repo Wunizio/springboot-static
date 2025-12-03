@@ -1,0 +1,17 @@
+body{
+    background-color: wheat;
+    font-size: 18px;
+    color: blueviolet;
+}
+
+img{
+    border: 20px black dotted;
+}
+
+ol{
+    border: 10px black double;
+}
+
+li{
+    border-left: 5px black solid;
+}
